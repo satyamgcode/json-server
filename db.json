@@ -1,0 +1,338 @@
+{
+  "files": [
+    {
+      "id": "2",
+      "name": "Specs",
+      "type": "folder",
+      "parentId": 1,
+      "checkedOutBy": null,
+      "createdBy": "alice@example.com",
+      "createdAt": "2025-02-10T10:00:00Z",
+      "metadata": {
+        "tags": "specs,engineering"
+      },
+      "versions": []
+    },
+    {
+      "id": "3",
+      "name": "Design.docx",
+      "type": "file",
+      "fileType": "docx",
+      "parentId": 2,
+      "checkedOutBy": null,
+      "createdBy": "bob@example.com",
+      "createdAt": "2025-02-11T12:00:00Z",
+      "metadata": {
+        "tags": "design,ui"
+      },
+      "versions": [
+        {
+          "note": "Initial upload",
+          "note_at": "2025-02-11T12:00:00Z",
+          "note_id": 1,
+          "uploadedBy": "bob@example.com",
+          "versionId": 1
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Requirements.pdf",
+      "type": "file",
+      "fileType": "pdf",
+      "parentId": 1,
+      "checkedOutBy": "charlie@example.com",
+      "createdBy": "charlie@example.com",
+      "createdAt": "2025-03-01T08:30:00Z",
+      "metadata": {
+        "tags": "requirements,client"
+      },
+      "versions": [
+        {
+          "note": "Client provided initial reqs",
+          "note_at": "2025-03-01T08:30:00Z",
+          "note_id": 1,
+          "uploadedBy": "charlie@example.com",
+          "versionId": 1
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Images",
+      "type": "folder",
+      "parentId": 1,
+      "checkedOutBy": null,
+      "createdBy": "admin@example.com",
+      "createdAt": "2025-04-01T10:00:00Z",
+      "metadata": {
+        "tags": "media,images"
+      },
+      "versions": []
+    },
+    {
+      "id": "6",
+      "name": "logo.png",
+      "type": "file",
+      "fileType": "png",
+      "parentId": 5,
+      "checkedOutBy": null,
+      "createdBy": "designer@example.com",
+      "createdAt": "2025-04-01T11:00:00Z",
+      "metadata": {
+        "tags": "logo,brand"
+      },
+      "versions": [
+        {
+          "note": "exported svg to png",
+          "note_at": "2025-04-01T11:05:00Z",
+          "note_id": 1,
+          "uploadedBy": "designer@example.com",
+          "versionId": 1
+        }
+      ]
+    },
+    {
+      "id": "0ad1",
+      "name": "jnj",
+      "type": "folder",
+      "parentId": "7593",
+      "checkedOutBy": null,
+      "createdBy": "me@example.com",
+      "createdAt": "2025-09-15T03:13:46.129Z",
+      "metadata": {
+        "tags": ""
+      },
+      "versions": []
+    },
+    {
+      "id": "7546",
+      "name": "jn",
+      "type": "folder",
+      "parentId": "0ad1",
+      "checkedOutBy": null,
+      "createdBy": "me@example.com",
+      "createdAt": "2025-09-15T03:14:24.491Z",
+      "metadata": {
+        "tags": ""
+      },
+      "versions": []
+    },
+    {
+      "id": "0148",
+      "name": "fhgjn",
+      "type": "folder",
+      "parentId": "c28c",
+      "checkedOutBy": null,
+      "createdBy": "me@example.com",
+      "createdAt": "2025-09-15T03:15:01.860Z",
+      "metadata": {
+        "tags": ""
+      },
+      "versions": []
+    },
+    {
+      "id": "b428",
+      "name": "uyfgjhgj",
+      "type": "folder",
+      "parentId": "0148",
+      "checkedOutBy": null,
+      "createdBy": "me@example.com",
+      "createdAt": "2025-09-15T03:15:15.868Z",
+      "metadata": {
+        "tags": ""
+      },
+      "versions": []
+    },
+    {
+      "id": "ae0c",
+      "name": "mohan",
+      "type": "file",
+      "fileType": "snsd",
+      "parentId": null,
+      "checkedOutBy": "me@example.comd",
+      "createdBy": "me@example.com",
+      "createdAt": "2025-09-15T04:07:14.112Z",
+      "metadata": {
+        "tags": "dd , fd, f,d "
+      },
+      "versions": [
+        {
+          "note": "Initial upload",
+          "note_at": "2025-09-15T04:07:14.112Z",
+          "note_id": 1,
+          "uploadedBy": "me@example.com",
+          "versionId": 1
+        },
+        {
+          "note": "Reverted to version 1",
+          "note_at": "2025-09-15T14:29:53.882Z",
+          "note_id": 2,
+          "uploadedBy": "me@example.com",
+          "versionId": 2
+        },
+        {
+          "note": "Reverted to version 2",
+          "note_at": "2025-09-15T14:30:04.867Z",
+          "note_id": 3,
+          "uploadedBy": "me@example.com",
+          "versionId": 3
+        },
+        {
+          "note": "Reverted to version 3",
+          "note_at": "2025-09-16T17:48:24.293Z",
+          "note_id": 4,
+          "uploadedBy": "me@example.com",
+          "versionId": 4
+        }
+      ]
+    },
+    {
+      "id": "c0d5",
+      "name": "new ",
+      "type": "folder",
+      "parentId": "1",
+      "checkedOutBy": null,
+      "createdBy": "me@example.com",
+      "createdAt": "2025-09-15T04:12:59.908Z",
+      "metadata": {
+        "tags": ""
+      },
+      "versions": []
+    },
+    {
+      "id": "3723",
+      "name": "new ",
+      "type": "folder",
+      "parentId": "1",
+      "checkedOutBy": null,
+      "createdBy": "me@example.com",
+      "createdAt": "2025-09-15T04:13:00.844Z",
+      "metadata": {
+        "tags": ""
+      },
+      "versions": []
+    },
+    {
+      "id": "db36",
+      "name": "hey this ",
+      "type": "folder",
+      "parentId": "1",
+      "checkedOutBy": null,
+      "createdBy": "me@example.com",
+      "createdAt": "2025-09-15T04:13:08.962Z",
+      "metadata": {
+        "tags": ""
+      },
+      "versions": []
+    },
+    {
+      "id": "db8d",
+      "name": "dummydd-pdf_2.pdf",
+      "type": "file",
+      "fileType": "pdf",
+      "parentId": null,
+      "checkedOutBy": null,
+      "createdBy": "me@example.com",
+      "createdAt": "2025-09-15T14:20:31.619Z",
+      "metadata": {
+        "tags": "hghgh"
+      },
+      "versions": [
+        {
+          "note": "Initial upload",
+          "note_at": "2025-09-15T14:20:31.619Z",
+          "note_id": 1,
+          "uploadedBy": "me@example.com",
+          "versionId": 1
+        },
+        {
+          "note": "xzxz",
+          "note_at": "2025-09-15T14:21:29.761Z",
+          "note_id": 2,
+          "uploadedBy": "me@example.com",
+          "versionId": 2
+        },
+        {
+          "note": "jk",
+          "note_at": "2025-09-15T14:37:49.540Z",
+          "note_id": 3,
+          "uploadedBy": "me@example.com",
+          "versionId": 3
+        },
+        {
+          "note": "kjhjkhj",
+          "note_at": "2025-09-15T14:37:56.364Z",
+          "note_id": 4,
+          "uploadedBy": "me@example.com",
+          "versionId": 4
+        }
+      ]
+    },
+    {
+      "id": "bc14",
+      "name": "sjhjdsd",
+      "type": "folder",
+      "parentId": null,
+      "checkedOutBy": null,
+      "createdBy": "me@example.com",
+      "createdAt": "2025-09-15T15:08:02.544Z",
+      "metadata": {
+        "tags": ""
+      },
+      "versions": []
+    },
+    {
+      "id": "d8ee",
+      "name": "dbjhjd",
+      "type": "folder",
+      "parentId": "bc14",
+      "checkedOutBy": null,
+      "createdBy": "me@example.com",
+      "createdAt": "2025-09-15T15:08:12.136Z",
+      "metadata": {
+        "tags": ""
+      },
+      "versions": []
+    },
+    {
+      "id": "099d",
+      "name": "fdfddd",
+      "type": "folder",
+      "parentId": null,
+      "checkedOutBy": null,
+      "createdBy": "me@example.com",
+      "createdAt": "2025-09-15T18:12:23.744Z",
+      "metadata": {
+        "tags": ""
+      },
+      "versions": []
+    },
+    {
+      "id": "9f9a",
+      "name": "jhjhj",
+      "type": "folder",
+      "parentId": "099d",
+      "checkedOutBy": null,
+      "createdBy": "me@example.com",
+      "createdAt": "2025-09-15T18:51:01.823Z",
+      "metadata": {
+        "tags": ""
+      },
+      "versions": []
+    },
+    {
+      "id": "c66c",
+      "name": "hjh",
+      "type": "folder",
+      "parentId": null,
+      "checkedOutBy": null,
+      "createdBy": "me@example.com",
+      "createdAt": "2025-09-16T17:09:41.373Z",
+      "metadata": {
+        "tags": ""
+      },
+      "versions": []
+    }
+  ]
+}
